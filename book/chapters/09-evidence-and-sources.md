@@ -1,6 +1,6 @@
-# Chapter 8: Evidence and Sources
+# Chapter 9: Evidence and Sources
 
-This chapter gathers the research behind the claims in Chapters 1 through 7. It shows where the evidence is strong, where it is limited, and where the book goes further than the data. Sources marked as still to be verified have not yet been checked against the original papers.
+This chapter gathers the research behind the claims in Chapters 1 through 8. It shows where the evidence is strong, where it is limited, and where the book goes further than the data. Sources marked as still to be verified have not yet been checked against the original papers.
 
 ## Bonobos
 
@@ -13,6 +13,18 @@ A 2014 study in *Nature* compared 18 chimpanzee communities with four bonobo com
 A 2019 study in *Hormones and Behavior* (Moscovice et al.) reported that 971 sexual events in one bonobo population were analyzed, and about 65% involved genital rubbing between females. Afterward, female pairs were more likely to stay close, and urinary oxytocin rose more after female-female contact than after heterosexual mating in that small sample. The study shows association and a limited sample. It does not show that the behavior exists for a single purpose or that the results apply to humans.
 
 Across other primates, strong social bonds among females have been linked to survival. In wild baboons, females with stronger bonds had higher infant survival (Silk et al., *Science*, 2003 **[to verify]**).
+
+## The missing human study (Chapter 7)
+
+The bonobo oxytocin result has no human counterpart. Human studies have measured oxytocin around orgasm during self-stimulation (Carmichael et al., 1987; Blaicher et al., 1999) and in women with male partners, and a 2021 systematic review found only 13 usable studies, most based on self-stimulation. A 2025 at-home study of couples found oxytocin peaked about 40 minutes after sex; its couples were men and women **[verify primary paper]**. No published study measures hormones after sexual contact between two women or follows what happens to their relationship afterward. This is an absence of evidence, not evidence of absence.
+
+Related human findings point in the same direction without testing the question:
+
+- A U.S. survey of more than 52,000 adults found that 86% of lesbian women usually or always reach orgasm during sex, compared with 65% of heterosexual women (Frederick et al., 2018). Self-report.
+- In 92 women, interest in intimacy with other women rose with progesterone, a hormone linked to bonding (Fleischman, Fessler & Cholakians, 2015). Small, measured motivation rather than behavior, not yet replicated.
+- Women under stress may turn toward other women, possibly through oxytocin (Taylor et al., 2000). A theory about friendship and stress, not about sex.
+
+Why the gap exists: sexual minority women made up 13.5% of NIH-funded LGBT projects in one analysis (2014), research on sexual and gender minorities was under 1% of NIH funding from 2012 to 2022, and a 1999 Institute of Medicine report found about one in three students had been warned that research on sexual orientation could harm their careers.
 
 ## Female collective action in human history
 

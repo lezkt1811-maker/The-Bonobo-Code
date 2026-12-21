@@ -44,6 +44,38 @@ PAUSE_HEADING = 1.0
 PAUSE_BLOCK = 0.6
 PAUSE_LIST_ITEM = 0.4
 
+# Words the voice mispronounces, respelled the way they should sound.
+# Longer entries first so "beta-endorphins" is handled before "endorphins".
+# To fix another word, add it here and run the "Remake chapter audio" action.
+PRONOUNCE = {
+    "beta-endorphins": "bay-tuh en-dor-fins",
+    "genito-genital": "jen-ih-toe jen-ih-tal",
+    "Pan paniscus": "Pan pan-iss-kus",
+    "GG-rubbing": "gee-gee rubbing",
+    "LuiKotale": "loo-ee-ko-tah-lay",
+    "dopamine": "dope-uh-meen",
+    "oxytocin": "ox-ee-toe-sin",
+    "endorphins": "en-dor-fins",
+    "endorphin": "en-dor-fin",
+    "prolactin": "pro-lak-tin",
+    "bonobos": "buh-no-bose",
+    "bonobo": "buh-no-bo",
+    "amygdala": "uh-mig-duh-luh",
+    "hypothalamus": "hi-po-thal-uh-mus",
+    "quiescence": "kwee-ess-ence",
+    "cortisol": "kor-tih-sol",
+    "clitoris": "klit-or-iss",
+    "clitoral": "klit-or-al",
+    "endogenous": "en-dodge-in-us",
+    "neuropeptide": "nyoor-oh-pep-tide",
+}
+
+
+def fix_pronunciation(s: str) -> str:
+    for word, said in PRONOUNCE.items():
+        s = re.sub(rf"(?<![A-Za-z]){re.escape(word)}(?![A-Za-z])", said, s, flags=re.IGNORECASE)
+    return s
+
 
 def fetch(url: str, dest: Path) -> Path:
     if not dest.exists():
@@ -72,6 +104,7 @@ def clean_inline(s: str) -> str:
     s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
     s = re.sub(r"\*(.+?)\*", r"\1", s)
     s = s.replace("`", "")
+    s = fix_pronunciation(s)
     return re.sub(r"\s+", " ", s).strip()
 
 
