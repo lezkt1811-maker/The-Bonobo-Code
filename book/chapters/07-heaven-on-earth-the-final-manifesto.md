@@ -1,4 +1,4 @@
-# Chapter 8: Heaven on Earth — The Final Manifesto
+# Chapter 7: Heaven on Earth — The Final Manifesto
 
 We started ninety miles south of the Congo River, watching our closest evolutionary relatives navigate a world untouched by patriarchy. We mapped the four-to-five-inch labyrinth of the clitoris, exposing the historical scam of sexual illiteracy that left eighty percent of women stranded in a mechanical dead end. We tore down the walls of compulsory heterosexuality, stripped away the performance anxiety of the phallocentric script, and tracked the wild, roaring neurochemistry of oxytocin, dopamine, and endorphins as they shatter the ego and spark infinite, bed-soaking, multi-orgasmic loops. And finally, we dismantled the oldest trick in the book: the artificial cage of isolation that kept women competing for crumbs instead of anchoring into the unshakeable power of sisterhood.
 
