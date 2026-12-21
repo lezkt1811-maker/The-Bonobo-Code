@@ -51,6 +51,8 @@ PRONOUNCE = {
     "beta-endorphins": "bay-tuh en-dor-fins",
     "genito-genital": "jen-ih-toe jen-ih-tal",
     "Pan paniscus": "Pan pan-iss-kus",
+    "GG-rubbing": "gee-gee rubbing",
+    "LuiKotale": "loo-ee-ko-tah-lay",
     "dopamine": "dope-uh-meen",
     "oxytocin": "ox-ee-toe-sin",
     "endorphins": "en-dor-fins",
